@@ -46,9 +46,11 @@ A family voice archive — record and keep the voices of the people you love, ti
 
 ### 🎉 Gather
 
-[![Gather preview](assets/gather-preview.png)](https://gather-app-beige.vercel.app)
+[![Gather preview](assets/gather-preview.png)](https://gather-app-juan.vercel.app)
 
-**[Live demo](https://gather-app-beige.vercel.app)**
+**[Live demo](https://gather-app-juan.vercel.app) &nbsp;•&nbsp; [Source](https://github.com/Cohort-nine/gather-app-monorepo)**
+
+*Try it:* log in as `maya_ortiz` with password `gather-demo-2026`.
 
 A social events app for small gatherings — block parties, potlucks, hobby meetups — built around who's *actually* showing up, not just who said they would.
 
