@@ -16,15 +16,18 @@ I build interactive, user-centered web apps — the kind people actually want to
 
 [![RWR preview](assets/rwr-preview.png)](https://rwr-sigma.vercel.app)
 
-**[Live demo](https://rwr-sigma.vercel.app) &nbsp;•&nbsp; [Source](https://github.com/cohortjuan/rwr) &nbsp;•&nbsp; [Build log](https://cohortjuan.github.io/rwr/)**
+**[Live demo](https://rwr-sigma.vercel.app) &nbsp;•&nbsp; [Demo video](https://cohortjuan.github.io/rwr/video/rwr-demo.mp4) &nbsp;•&nbsp; [Source](https://github.com/cohortjuan/rwr) &nbsp;•&nbsp; [Build log](https://cohortjuan.github.io/rwr/)**
 
 A retro game for thinking about work. A lion cub named Todah asks about real moments from your life, you mark the evidence on a map, and you set one goal of your own. He roars only when you say you've reached it.
+
+🏁 *Submitted to the 2026 Good Soil Fall Code Jam, November 27, 2026. Theme: Season of Change.*
 
 - 🧭 Four levels of guided interview — what you love, what you're good at, what the world needs, what can pay — with an AI guide that asks and never tells you what to be
 - 📊 Three career paths to test, picked from 756 real occupations with pay, training, and outlook from U.S. Bureau of Labor Statistics data, not from the AI
 - 🔒 Privacy first — your name never leaves the device, guest play needs no account, and the whole game runs from written questions if you turn the AI off
 - 📺 Pixel art, a wardrobe for your lion, speech-to-text answers, and an old TV set drawn in CSS
-- ⚡ Next.js 16 · React 19 · TypeScript · Supabase Auth · Groq API
+- 🗝️ Accounts on Supabase Auth, with a Postgres schema locked by row level security and a profile made for every new account by a database trigger
+- ⚡ Next.js 16 · React 19 · TypeScript · Supabase (Auth + Postgres) · Groq API
 
 <br>
 
